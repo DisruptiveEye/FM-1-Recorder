@@ -1,0 +1,6 @@
+{
+  "name": "FM-1 Recorder",
+  "description": "USB audio recorder for M-Vave FM-1 with real-time waveform display, live monitoring, and WAV or MP3 export.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
