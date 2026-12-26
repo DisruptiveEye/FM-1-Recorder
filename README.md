@@ -1,4 +1,4 @@
-# FM-1 Recorder
+# M-VAVE FM-1 Recorder
 
 A browser-based USB audio recorder designed for capturing audio directly from an **M-Vave FM-1** (or any standard USB audio class interface) with real-time waveform visualization, low-latency live monitoring, and client-side **WAV** and **MP3** export.
 
